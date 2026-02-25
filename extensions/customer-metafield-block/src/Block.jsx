@@ -52,7 +52,7 @@ export function Extension() {
     return (
       <s-pos-block heading={i18n.translate('block_heading')}>
         <s-box padding="large">
-          <s-badge status="critical">{error}</s-badge>
+          <s-badge tone="critical">{error}</s-badge>
         </s-box>
       </s-pos-block>
     );

@@ -102,7 +102,7 @@ function Extension() {
         <s-section>
           {error && (
             <s-box padding="base">
-              <s-banner status="critical">{error}</s-banner>
+              <s-banner tone="critical">{error}</s-banner>
             </s-box>
           )}
 
