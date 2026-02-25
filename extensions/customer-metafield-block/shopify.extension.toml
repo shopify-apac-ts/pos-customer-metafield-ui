@@ -1,0 +1,20 @@
+api_version = "2026-01"
+
+[[extensions]]
+type = "ui_extension"
+name = "t:name"
+uid = "56719a19-a093-1a29-8d18-d5af42ae023adf3b1452"
+handle = "customer-metafield-block"
+description = "t:description"
+
+[[extensions.targeting]]
+module = "./src/Block.jsx"
+target = "pos.customer-details.block.render"
+
+[[extensions.targeting]]
+module = "./src/MenuItem.jsx"
+target = "pos.customer-details.action.menu-item.render"
+
+[[extensions.targeting]]
+module = "./src/Action.jsx"
+target = "pos.customer-details.action.render"
